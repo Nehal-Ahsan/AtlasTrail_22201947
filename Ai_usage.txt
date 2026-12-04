@@ -1,0 +1,29 @@
+AI USAGE DISCLOSURE
+ChatGPT generated this reference Android project, including its Kotlin source, Gradle configuration, documentation, tests and architecture. The user supplied the API reference, exam specification, sample archives and student API key. The Kotlin sample's Gradle wrapper files were reused; its login application source was not reused. The Flutter archive was inspected but not incorporated. The project uses common open-source Android libraries.
+
+ChatGPT executed 26 standalone Kotlin domain logic assertions and attempted a Gradle build. The build could not download Gradle because DNS/network access was unavailable; full Android compilation and runtime tests were not verified. No live server writes were made. Code similarity was not measured or guaranteed. The student must personally review, understand, adapt as permitted, and test the project, and comply with the course's academic integrity and AI disclosure requirements before using any portion for assessment.
+
+
+
+ADDITIONAL AI ASSISTANCE
+
+ChatGPT provided assistance with:
+- Android Studio project configuration.
+- Gradle build troubleshooting.
+- API integration and JSON error handling.
+- Handling missing landmark coordinates and titles.
+- Functional testing instructions.
+- Offline caching and synchronization testing.
+- Project documentation.
+
+MANUAL TESTING
+
+I built and tested the application using Android Studio and a Pixel 6 emulator.
+
+I performed functional tests and applied the AI-suggested correction to LandmarkApi.kt.
+
+I tested landmark management, GPS detection, image uploading, visit processing, sorting, filtering, offline storage and automatic synchronization.
+
+I did not perform physical device testing.
+
+

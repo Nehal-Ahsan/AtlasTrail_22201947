@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.AtlasTrail" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#176B64</item>
+        <item name="colorSecondary">#9A5A25</item>
+        <item name="android:statusBarColor">#123D3B</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">#F5F7F5</item>
+    </style>
+</resources>

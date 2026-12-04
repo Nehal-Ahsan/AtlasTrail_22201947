@@ -1,0 +1,16 @@
+MANUAL ACCEPTANCE TESTS — NOT YET RUN
+01 Build debug APK and run JUnit tests using the commands in README.txt.
+02 Open Landmarks online. Confirm API accepts 22201947 and list matches server.
+03 Open Map: Bangladesh initial center, marker details and relative colors.
+04 Test ascending/descending scores; minimum score inclusive; empty results.
+05 Deny location permission. Confirm error and no visit added.
+06 Grant permission and set a current GPS position. Record a visit; Activity should show queued/pending, then completed with distance (meters).
+07 Disable internet after loading landmarks. Restart app; cached list remains, cached tiles and images may be visible.
+08 With GPS available and internet disabled, record a visit. Confirm queued entry. Close and reopen the app. Reconnect. Confirm completion without manually submitting again.
+09 Close app while a server job is pending; reopen after some time and verify its status/distance.
+10 Test invalid API key only in a local test build; confirm HTTP 403 feedback; revert key.
+11 Create an authorized test landmark with GPS and valid JPEG/PNG/WebP under 2 MB. Confirm refresh and marker. Test blank title, invalid coordinates and oversized image rejection.
+12 Soft delete only your own authorized test landmark; verify disappearance. Restore it from Add/View and confirm reappearance.
+13 Disable network during refresh and create/delete; verify helpful errors, retained cache and responsive UI.
+14 Rotate during navigation and Add/View draft; verify saved state and no crash.
+15 Test background retry after temporary server failure where safely reproducible. Avoid repeated writes to the faculty server.

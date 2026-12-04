@@ -1,0 +1,5 @@
+PASS: XML files parse.
+PASS: six API action strings present.
+PASS: supplied student key configured.
+PASS: required root documentation and Gradle wrapper present.
+These static checks do not establish Android build success.

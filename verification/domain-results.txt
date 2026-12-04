@@ -1,0 +1,27 @@
+PASS descending plus inclusive filter
+PASS ascending order
+PASS empty filter
+PASS empty dataset
+PASS coordinate boundary
+PASS invalid latitude
+PASS invalid longitude
+PASS NaN
+PASS infinite coordinate
+PASS low score
+PASS medium score
+PASS high score
+PASS equal scores
+PASS timeout retry
+PASS rate limit retry
+PASS server failure retry
+PASS invalid key not retried
+PASS missing job not retried
+PASS done terminal
+PASS failed terminal
+PASS pending nonterminal
+PASS queued nonterminal
+PASS valid image boundary
+PASS oversized image
+PASS invalid MIME
+PASS empty file
+26 checks passed
